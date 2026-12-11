@@ -1,0 +1,27 @@
+# Виртуальные окружения
+.venv/
+drone_env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Файлы окружения
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Распространение / сборка
+dist/
+build/
+*.egg-info/
